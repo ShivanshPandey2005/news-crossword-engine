@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "EPISODES#",
+    "#R###E##A",
+    "#A#ARCHER",
+    "#N###E##Y",
+    "GAUTAM##A",
+    "#V#R#B##N",
+    "###U#E###",
+    "#CAMERA##",
+    "###P#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "EPISODES",
+      "clue": "Milestone marked with set celebration and cake cutting",
+      "topic": "entertainment",
+      "source": {
+        "title": "KBC 18 Completes 100 Episodes: From New Lifelines To Rs 7 Crore Jackpot, Here's What Changed This Season",
+        "url": "https://www.news18.com/movies/television/kbc-18-completes-100-episodes-from-new-lifelines-to-rs-7-crore-jackpot-heres-what-changed-this-season-ws-l-10487502.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PRANAV",
+      "clue": "Young grandmaster who became new World Rapid Champion",
+      "topic": "sports",
+      "source": {
+        "title": "Meet V Pranav: The 20-Year-Old Grandmaster Who Became India's New World Rapid Champion",
+        "url": "https://www.news18.com/sports/chess/meet-v-pranav-the-20-year-old-grandmaster-who-became-indias-new-world-rapid-champion-ws-lt-10487015.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "DECEMBER",
+      "clue": "Month in which Coach Irwansyah contract ends",
+      "topic": "sports",
+      "source": {
+        "title": "'Will Not Be Continuing Our Journey Together': PV Sindhu Confirms End Of Two-Year Partnership With Coach",
+        "url": "https://www.news18.com/sports/badminton/will-not-be-continuing-our-journey-together-pv-sindhu-confirms-end-of-two-year-partnership-with-coach-ws-klt-10487412.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "ARYAN",
+      "clue": "Director praised for post-credits appearance",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rajat Bedi Calls Aryan Khan’s King Entry ‘Amazing’, Says He Would Love To See Him Act More",
+        "url": "https://www.news18.com/movies/bollywood/rajat-bedi-calls-aryan-khans-king-entry-amazing-says-he-would-love-to-see-him-act-more-ws-l-10488151.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "ARCHER",
+      "clue": "Pacer who took six wickets in over sixty overs",
+      "topic": "sports",
+      "source": {
+        "title": "SA Great Questions Jofra Archer's Intensity, Says He's 'Disappointed' With His Career",
+        "url": "https://www.news18.com/cricket/sa-great-questions-jofra-archers-intensity-says-hes-disappointed-with-his-career-ws-l-10488056.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GAUTAM",
+      "clue": "UP Congress leader Rajendra Pal who refused to share candidate list",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Alliance On Track': Akhilesh Yadav Says SP-Congress Tie-Up May Be Finalised Soon",
+        "url": "https://www.news18.com/india/akhilesh-yadav-sp-congress-alliance-on-track-seat-sharing-ws-l-10487941.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TRUMP",
+      "clue": "US President who warned Washington may go all the way against Cuba",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Treacherous Attack': Cuba Severs Ties With US, To Expel Diplomats After Military Strikes",
+        "url": "https://www.news18.com/world/treacherous-attack-cuba-severs-ties-with-us-to-expel-diplomats-after-military-strikes-10486886.html",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CAMERA",
+      "clue": "Hardware feature highlighting Redmi Note 14 Pro+ 5G",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Are AI Phone Features Actually Useful? Phones With Real AI Tools, Under Rs 35,000",
+        "url": "https://www.news18.com/tech/m-amz-m-amz-10487913.html",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "7D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "3D",
+          "guess": "DECEMBER"
+        },
+        {
+          "word": "6A",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMERA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "1A",
+          "guess": "EPISODES"
+        },
+        {
+          "word": "7D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "DECEMBER"
+        },
+        {
+          "word": "4D",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "6A",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMERA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PRANAV"
+        },
+        {
+          "word": "6A",
+          "guess": "GAUTAM"
+        },
+        {
+          "word": "8A",
+          "guess": "CAMERA"
+        },
+        {
+          "word": "7D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "NOVEMBER"
+        },
+        {
+          "word": "1A",
+          "guess": "EPISODES"
+        },
+        {
+          "word": "4D",
+          "guess": "NOLAN"
+        },
+        {
+          "word": "5A",
+          "guess": "BUMRAH"
+        },
+        {
+          "word": "3D",
+          "guess": "DECEMBER"
+        },
+        {
+          "word": "5A",
+          "guess": "ORCHID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

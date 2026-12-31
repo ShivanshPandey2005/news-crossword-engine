@@ -1,0 +1,165 @@
+{
+  "summary": {
+    "complete": false,
+    "stopped_by": "gemini-3.5-flash-lite: HTTP 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+    "pairs": 6,
+    "pairs_planned": 12,
+    "untrained": {
+      "plays": 18,
+      "plays_on_target": 9,
+      "mean_distance": 0.611,
+      "mean_solved": 6.22
+    },
+    "learned": {
+      "plays": 18,
+      "plays_on_target": 10,
+      "mean_distance": 0.556,
+      "mean_solved": 6.33
+    }
+  },
+  "puzzles": [
+    {
+      "creator": "untrained",
+      "day": "2026-12-28",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "distance": 0.33
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-28",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "distance": 0.67
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-29",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 1.33
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-29",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 6
+      },
+      "distance": 0.33
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-30",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 0.67
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-30",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "distance": 0.67
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-23",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      "distance": 0.0
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-23",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "distance": 1.33
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-24",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      },
+      "distance": 0.33
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-24",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "distance": 0.0
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-25",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 5
+      },
+      "distance": 1.0
+    },
+    {
+      "creator": "learned",
+      "day": "2026-12-25",
+      "seed": 0,
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "distance": 0.33
+    },
+    {
+      "creator": "untrained",
+      "day": "2026-12-28",
+      "seed": 1,
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "distance": 1.0
+    }
+  ]
+}

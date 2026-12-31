@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-16",
+  "grid": [
+    "##M#B####",
+    "#IYER#K##",
+    "##S#U#H##",
+    "DOOMSDAY#",
+    "E#R#S#N#R",
+    "L#E#E###O",
+    "H###L###H",
+    "I#BISHNOI",
+    "########T"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MYSORE",
+      "clue": "Spoke to Jiostar about leadership discussions",
+      "topic": "sports",
+      "source": {
+        "title": "Will Ben Stokes Captain KKR In IPL 2027? 'No Doubts About What He Can Offer'",
+        "url": "https://www.news18.com/cricket/will-ben-stokes-captain-kkr-in-ipl-2027-no-doubts-about-what-he-can-offer-ws-blt-10469700.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BRUSSELS",
+      "clue": "City where PM Modi signed the EU free trade deal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India, EU FTA Signed In Brussels, To Offer Duty-Free Access To 91% Of Indian Exports",
+        "url": "https://www.news18.com/world/india-eu-fta-signed-in-brussels-pm-modi-von-der-leyen-and-european-council-president-present-10470560.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "IYER",
+      "clue": "Led Kolkata Knight Riders a year earlier",
+      "topic": "sports",
+      "source": {
+        "title": "From Matheesha Pathirana To Rishabh Pant: Most Expensive Players In IPL Auction History",
+        "url": "https://www.news18.com/cricket/from-matheesha-pathirana-to-rishabh-pant-most-expensive-players-in-ipl-auction-history-ws-l-10469446.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "KHAN",
+      "clue": "Lead star of Maatrubhumi whose film struggled at box office",
+      "topic": "entertainment",
+      "source": {
+        "title": "Maatrubhumi Box Office Collection Day 12: Salman Khan Film Fails To Pick Up, Earns Just Rs 55 Lakh",
+        "url": "https://www.news18.com/movies/bollywood/maatrubhumi-box-office-collection-day-12-salman-khan-film-fails-to-pick-up-earns-just-rs-55-lakh-10469399.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DOOMSDAY",
+      "clue": "Subtitle of the new Avengers film facing critical score drops",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday Gets Lowest-Ever Rotten Tomatoes Score For An Avengers Film Ahead Of India Release",
+        "url": "https://www.news18.com/movies/hollywood/avengers-doomsday-gets-lowest-ever-rotten-tomatoes-score-for-an-avengers-film-ahead-of-india-release-10469396.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "DELHI",
+      "clue": "Ex-showroom benchmark location for car maker",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Maruti Suzuki Announces Car Price Hike Of Up To Rs 30,000 From January 2027",
+        "url": "https://www.news18.com/business/economy/maruti-suzuki-announces-car-price-hike-of-up-to-rs-30000-from-january-2027-10468993.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "ROHIT",
+      "clue": "Indian opener who hit 100 international sixes against Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma Becomes First Player To Hit 100 International Sixes Against Sri Lanka",
+        "url": "https://www.news18.com/cricket/rohit-sharma-becomes-first-player-to-hit-100-international-sixes-against-sri-lanka-ws-l-10470692.html",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "BISHNOI",
+      "clue": "Gang named by police in Galaxy Apartments firing case",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bollywood Under Threat: From Salman Khan To Tiger Shroff And Ekta Kapoor – A Timeline Of Attacks",
+        "url": "https://www.news18.com/movies/bollywood/bollywood-under-threat-from-salman-khan-to-tiger-shroff-and-ekta-kapoor-a-timeline-of-attacks-10469691.html",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRUSSELS"
+        },
+        {
+          "word": "4D",
+          "guess": "AMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3A",
+          "guess": "IYER"
+        },
+        {
+          "word": "7A",
+          "guess": "BISHNOI"
+        },
+        {
+          "word": "1D",
+          "guess": "MYSORE"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "2D",
+          "guess": "BRUSSELS"
+        },
+        {
+          "word": "7A",
+          "guess": "BISHNOI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "3A",
+          "guess": "IYER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "ALAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "4D",
+          "guess": "AMAN"
+        },
+        {
+          "word": "5A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "2D",
+          "guess": "BRUSSELS"
+        },
+        {
+          "word": "7A",
+          "guess": "BISHNOI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SEAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

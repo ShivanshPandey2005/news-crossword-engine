@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-17",
+  "grid": [
+    "##M######",
+    "G#CHINA##",
+    "O#G###L#H",
+    "YORKSHIRE",
+    "A#O#U#E#T",
+    "L#R#Z#N#M",
+    "##Y#U###Y",
+    "####MOVIE",
+    "####E###R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "MCGRORY",
+      "clue": "Scottish footballer Jimmy whose headed goals record was matched by Ronaldo",
+      "topic": "sports",
+      "source": {
+        "title": "Cristiano Ronaldo Scripts History, Matches 89-Year-Old World Record With Al-Nassr Brace",
+        "url": "https://www.news18.com/sports/football/cristiano-ronaldo-scripts-history-matches-89-year-old-world-record-with-al-nassr-brace-10471696.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "GOYAL",
+      "clue": "Minister who stated Europe will give India €500 million for greening efforts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Congress Never Had Courage': Piyush Goyal Hails India-EU FTA, Says Modi Govt 'Not Wary Of Trade Deals'",
+        "url": "https://www.news18.com/india/congress-never-had-courage-piyush-goyal-hails-india-eu-fta-says-modi-govt-not-wary-of-trade-deals-ws-rt-10470793.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "CHINA",
+      "clue": "Country that Western powers aim to reduce trade dependence on",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Historic Trade Deals: Why Pacts With India Are A Big Win For US And Europe",
+        "url": "https://www.news18.com/india/historic-trade-deals-why-pacts-with-india-are-a-big-win-for-us-and-europe-ws-l-10471302.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ALIEN",
+      "clue": "Creature type featured in the first look of Akshay Kumar's Samuk",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samuk First Look Out: Akshay Kumar Starrer Teases Terrifying Alien Threat, Makers Reveal No AI Or VFX Used",
+        "url": "https://www.news18.com/movies/bollywood/samuk-first-look-out-akshay-kumar-starrer-teases-terrifying-alien-threat-makers-reveal-no-ai-or-vfx-used-ws-kl-10471150.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "HETMYER",
+      "clue": "Earned Rs 11 crore last year",
+      "topic": "sports",
+      "source": {
+        "title": "Shimron Hetmyer To Quit IPL 2027 Over Low Payday? 'He Might Run Away To PSL'",
+        "url": "https://www.news18.com/cricket/shimron-hetmyer-to-quit-ipl-2027-over-low-payday-he-might-run-away-to-psl-10471649.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "YORKSHIRE",
+      "clue": "County side captained by Jonny Bairstow in past seasons",
+      "topic": "sports",
+      "source": {
+        "title": "Jonny Bairstow Joins PSL, Signs Two-Year Deal Worth Rs 5.54 Crore",
+        "url": "https://www.news18.com/cricket/jonny-bairstow-joins-psl-signs-two-year-deal-worth-rs-5-54-crore-ws-lt-10470978.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "SUZUME",
+      "clue": "Hit theatres four years before 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Suzume Filmmaker Makoto Shinkai Announces Next Anime Feature ‘Window Between Us’ | First Look Out",
+        "url": "https://www.news18.com/movies/anime/suzume-filmmaker-makoto-shinkai-announces-next-anime-feature-window-between-us-first-look-out-ws-l-10472014.html",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "MOVIE",
+      "clue": "Word used by netizens describing Avengers Doomsday as a nightmare",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday X Review: Netizens Praise Robert Downey Jr's Return But Find Storyline 'All Over The Plac",
+        "url": "https://www.news18.com/movies/hollywood/avengers-doomsday-twitter-review-netizens-praise-robert-downey-jrs-return-but-find-storyline-all-over-the-place-ws-t-10471011.html",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MCGRORY"
+        },
+        {
+          "word": "6A",
+          "guess": "YORKSHIRE"
+        },
+        {
+          "word": "4D",
+          "guess": "ALIEN"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "HETMYER"
+        },
+        {
+          "word": "3A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7D",
+          "guess": "SNATCH"
+        },
+        {
+          "word": "8A",
+          "guess": "PLACE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MCGRORY"
+        },
+        {
+          "word": "4D",
+          "guess": "ALIEN"
+        },
+        {
+          "word": "6A",
+          "guess": "YORKSHIRE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "MESSY"
+        },
+        {
+          "word": "7D",
+          "guess": "SUZUME"
+        },
+        {
+          "word": "3A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOYAL"
+        },
+        {
+          "word": "4D",
+          "guess": "ALIEN"
+        },
+        {
+          "word": "1D",
+          "guess": "MCGRORY"
+        },
+        {
+          "word": "8A",
+          "guess": "MESSY"
+        },
+        {
+          "word": "6A",
+          "guess": "YORKSHIRE"
+        },
+        {
+          "word": "3A",
+          "guess": "CHINA"
+        },
+        {
+          "word": "7D",
+          "guess": "SPIDER"
+        },
+        {
+          "word": "5D",
+          "guess": "REVENUE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

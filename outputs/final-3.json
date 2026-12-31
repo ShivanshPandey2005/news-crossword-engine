@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "M#R##H#F#",
+    "U#A#RAEES",
+    "MANN#V#B#",
+    "B#D##A#R#",
+    "A#H##N#U#",
+    "I#A#YADAV",
+    "##W####R#",
+    "#GANGULY#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MUMBAI",
+      "clue": "Finished atop Group B with 24 points",
+      "topic": "sports",
+      "source": {
+        "title": "Big Boost For Mumbai! Vijay Hazare Trophy First For Yashasvi Jaiswal Before India Test Camp",
+        "url": "https://www.news18.com/cricket/big-boost-for-mumbai-vijay-hazare-trophy-first-for-yashasvi-jaiswal-before-india-test-camp-10489293.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RANDHAWA",
+      "clue": "Punjabi singer who apologized for posting an AI-generated image",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guru Randhawa Apologises After Backlash Over AI-Generated Picture With Guru Nanak Dev Ji, Deletes Post",
+        "url": "https://www.news18.com/movies/bollywood/guru-randhawa-apologises-after-backlash-over-ai-generated-picture-with-guru-nanak-dev-ji-deletes-post-10488982.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HAVANA",
+      "clue": "Cuban capital where US Secretary Marco Rubio conveyed Washington's terms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump Says 'Free Cuba' Is Coming After US Strikes: 'American Patience With Cuban Dictatorship Not Unlimited",
+        "url": "https://www.news18.com/world/trump-says-free-cuba-is-coming-after-us-strikes-american-patience-with-cuban-dictatorship-not-unlimited-ws-l-10488515.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "FEBRUARY",
+      "clue": "Month when the Harry Potter season finale will stream in India",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harry Potter Series Creates History In India With 1.2 Crore Viewers In Just 3 Days",
+        "url": "https://www.news18.com/movies/web-series/harry-potter-series-creates-history-in-india-with-1-2-crore-viewers-in-just-3-days-10489623.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "RAEES",
+      "clue": "2017 action movie featuring the character known as the King of Fatehpura",
+      "topic": "entertainment",
+      "source": {
+        "title": "Raees Director Backs Shah Rukh Khan Amid King Legal Controversy: 'Dharam Ka Dhandha Nahi Karta'",
+        "url": "https://www.news18.com/movies/bollywood/raees-director-backs-shah-rukh-khan-amid-king-legal-controversy-dharam-ka-dhandha-nahi-karta-ws-t-10489323.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MANN",
+      "clue": "Punjab Chief Minister who hit out at opposition parties over lack of a roadmap",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'No Roadmap With Any Party': Bhagwant Mann Hits Out At Opposition Ahead Of Punjab Polls, Takes 'Zero' Dig A",
+        "url": "https://www.news18.com/india/no-roadmap-with-any-party-bhagwant-mann-takes-on-oppn-ahead-of-punjab-polls-takes-zero-dig-at-sad-bjp-alliance-10489558.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "YADAV",
+      "clue": "Surname of the SP president who offered 43 seats to Congress",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UP Polls 2027: Congress Unhappy With SP's 43-Seat Offer, Was Hoping For 70, Say Sources",
+        "url": "https://www.news18.com/india/up-polls-2027-samajwadi-party-congress-seat-sharing-43-seats-ws-l-10489604.html",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GANGULY",
+      "clue": "Gave an interview on JioStar platform",
+      "topic": "sports",
+      "source": {
+        "title": "Ganguly Warns India Ahead Of Border-Gavaskar Trophy: 'No Way Australia Can Be Taken Lightly",
+        "url": "https://www.news18.com/cricket/ganguly-warns-india-ahead-of-border-gavaskar-trophy-no-way-australia-can-be-taken-lightly-ws-l-10488662.html",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "7A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "1D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "2D",
+          "guess": "RANDHAWA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "5A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "8A",
+          "guess": "GANGULY"
+        },
+        {
+          "word": "4D",
+          "guess": "FEBRUARY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "7A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "4D",
+          "guess": "FEBRUARY"
+        },
+        {
+          "word": "2D",
+          "guess": "RANDHAWA"
+        },
+        {
+          "word": "3D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "5A",
+          "guess": "RAEES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MANN"
+        },
+        {
+          "word": "3D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "7A",
+          "guess": "YADAV"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RANDHAWA"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "MUMBAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

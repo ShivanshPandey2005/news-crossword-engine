@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-15",
+  "grid": [
+    "########A",
+    "#SAIKIA#S",
+    "####O#P#S",
+    "####H#P#O",
+    "##M#L#L#C",
+    "#POLICE#H",
+    "##D##O##A",
+    "##IBRAHIM",
+    "#####L###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ASSOCHAM",
+      "clue": "Led by President Nirmal K. Minda",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India-US Trade Deal Could Push India's Exports To $700 Billion By 2036: ASSOCHAM",
+        "url": "https://www.news18.com/business/economy/india-us-trade-deal-could-push-indias-exports-to-700-billion-by-2036-assocham-10467520.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "SAIKIA",
+      "clue": "BCCI secretary Devajit who announced plans to stop short-notice IPL exits",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI Springs Into Action After Jansen, Marsh Withdraw From IPL: 'Not Expected From Professionals'",
+        "url": "https://www.news18.com/cricket/bcci-springs-into-action-after-jansen-marsh-withdraw-from-ipl-not-expected-from-professionals-ws-lt-10467402.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "KOHLI",
+      "clue": "Taunted with a remark about New Zealand",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI Concerned About India Dressing Room Atmosphere After Gambhir's Outburst",
+        "url": "https://www.news18.com/cricket/bcci-concerned-about-india-dressing-room-atmosphere-after-gambhirs-outburst-ws-l-10468114.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "APPLE",
+      "clue": "Tech company whose MacBook Neo is listed among top laptops under Rs 80,000",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Best Laptops Under Rs 80,000: Top Options From ASUS, Lenovo, HP, Acer And Apple",
+        "url": "https://www.news18.com/tech/m-amz-m-amz-ws-l-10468291.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "MODI",
+      "clue": "IPL founder Lalit who called for a ban on the PCB chairman",
+      "topic": "sports",
+      "source": {
+        "title": "Lalit Modi Calls For 'Ban' On Mohsin Naqvi, Accuses PCB Of Using 'Betting Money' For IPL Poaching",
+        "url": "https://www.news18.com/cricket/lalit-modi-calls-for-ban-on-mohsin-naqvi-accuses-pcb-of-using-betting-money-for-ipl-poaching-ws-l-10468598.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "POLICE",
+      "clue": "Examining footage near Midas Chambers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tusshar Kapoor Received Rs 5 Crore Extortion Threat Before Firing Outside Sister Ekta Kapoor's Office: What",
+        "url": "https://www.news18.com/movies/bollywood/tusshar-kapoor-received-rs-5-crore-extortion-threat-before-firing-outside-sister-ekta-kapoors-office-what-we-know-ws-l-10468832.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "COAL",
+      "clue": "Coking fuel material among the key energy products India plans to buy from US",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India To Buy $500 Billion Of US Goods In Five Years: What Will It Purchase?",
+        "url": "https://www.news18.com/business/economy/india-to-buy-500-billion-of-us-goods-in-five-years-what-will-it-purchase-10467210.html",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "IBRAHIM",
+      "clue": "Saif Ali Khan's son who was allegedly mocked by influencer Orry",
+      "topic": "entertainment",
+      "source": {
+        "title": "Saif Ali Khan Breaks Silence On Posing With Orry Amid His Fallout With Sara-Ibrahim: 'It Was A Pic With A F",
+        "url": "https://www.news18.com/movies/bollywood/saif-ali-khan-breaks-silence-on-posing-with-orry-amid-his-fallout-with-sara-ibrahim-it-was-a-pic-with-a-fan-ws-t-10467785.html",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "SAIKIA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "COAL"
+        },
+        {
+          "word": "3D",
+          "guess": "KOHLI"
+        },
+        {
+          "word": "6A",
+          "guess": "INDICE"
+        },
+        {
+          "word": "1D",
+          "guess": "MINDARET"
+        },
+        {
+          "word": "8A",
+          "guess": "IBRAHIM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "MINDANUM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "COAL"
+        },
+        {
+          "word": "6A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "8A",
+          "guess": "IBRAHIM"
+        },
+        {
+          "word": "2A",
+          "guess": "SAIKIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "IBRAHIM"
+        },
+        {
+          "word": "4D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "7D",
+          "guess": "COAL"
+        },
+        {
+          "word": "1D",
+          "guess": "ASSOCHAM"
+        },
+        {
+          "word": "2A",
+          "guess": "SAIKIA"
+        },
+        {
+          "word": "3D",
+          "guess": "KIWIS"
+        },
+        {
+          "word": "6A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "5D",
+          "guess": "MODI"
+        },
+        {
+          "word": "3D",
+          "guess": "KAURI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#JAISWAL#",
+    "B###A#B##",
+    "O#GANDHI#",
+    "R#I#T#I##",
+    "DELHI#S##",
+    "E#L#N#H##",
+    "R##COVER#",
+    "S#####K##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "JAISWAL",
+      "clue": "Batter who put selectors on notice with an unbeaten 102 in VHT",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal Puts Selectors On Notice With 102 In VHT Before Zimbabwe Series",
+        "url": "https://www.news18.com/cricket/yashasvi-jaiswal-puts-selectors-on-notice-with-102-in-vht-before-zimbabwe-series-ws-l-10474578.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SANTINO",
+      "clue": "Dino Morea's brother who served as a director at UBO Ridez",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dino Morea Was Questioned By ED Over Rs 52 Lakh Luxury Car Linked To Mithi River Desilting Scam Accused",
+        "url": "https://www.news18.com/movies/bollywood/questioned-by-ed-over-rs-52-lakh-luxury-car-linked-to-mithi-river-desilting-scam-accused-ws-klt-10474496.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ABHISHEK",
+      "clue": "Full-time T20I opener competing with Sooryavanshi for a backup ODI spot",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi Can Get Maiden ODI Call-Up For Zimbabwe Series",
+        "url": "https://www.news18.com/cricket/vaibhav-sooryavanshi-can-get-maiden-odi-call-up-for-zimbabwe-series-ws-l-10474764.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BORDERS",
+      "clue": "Drawn barrier crossed by persistent audiences",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mahira Khan Says 'They Draw Borders' Over Netflix Show's Ban In India, Netizens Ask 'What About Dhurandhar?",
+        "url": "https://www.news18.com/movies/bollywood/mahira-khan-says-they-draw-borders-over-netflix-shows-ban-in-india-netizens-ask-what-about-dhurandhar-ws-klt-10474729.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "GANDHI",
+      "clue": "Politician whose age was recorded as 35 on the disputed 1980 voter list",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Indian Citizen In 1983, Voter In 1980’: BJP Questions Sonia Gandhi After Court Orders FIR",
+        "url": "https://www.news18.com/india/indian-citizen-in-1983-voter-in-1980-bjp-questions-sonia-gandhi-after-court-orders-fir-ws-rt-10474701.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GILL",
+      "clue": "Indian captain who hit an unbeaten 172 against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Shubman Gill Slams 172*, Virat Kohli Hits Hundred As India Thrash Sri Lanka To Clinch Series",
+        "url": "https://www.news18.com/cricket/shubman-gill-slams-172-virat-kohli-hits-hundred-as-india-thrash-sri-lanka-to-clinch-series-ws-t-10474959.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DELHI",
+      "clue": "Police force that registered an FIR following a local court order",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi Police Files FIR Against Sonia Gandhi In Voter List Case Following Court Order",
+        "url": "https://www.news18.com/india/delhi-police-files-fir-against-sonia-gandhi-in-voter-list-case-following-court-order-10474785.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "COVER",
+      "clue": "Target area for Shanaka's 18th-over punch",
+      "topic": "sports",
+      "source": {
+        "title": "Virat Kohli Equals Sachin Tendulkar's Record Of Most Centuries Vs Sri Lanka",
+        "url": "https://www.news18.com/cricket/virat-kohli-equals-sachin-tendulkars-record-of-most-centuries-vs-sri-lanka-ws-l-10474916.html",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "1A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "6A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "7A",
+          "guess": "COVER"
+        },
+        {
+          "word": "5D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTINO"
+        },
+        {
+          "word": "5A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "4D",
+          "guess": "MINDSET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "6A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTINO"
+        },
+        {
+          "word": "5A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "3D",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "4D",
+          "guess": "BORDERS"
+        },
+        {
+          "word": "7A",
+          "guess": "COVER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAISWAL"
+        },
+        {
+          "word": "5D",
+          "guess": "GILL"
+        },
+        {
+          "word": "6A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5A",
+          "guess": "GANDHI"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTINO"
+        },
+        {
+          "word": "3D",
+          "guess": "ABHISHEK"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "COVER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###D#####",
+    "##MORTAZA",
+    "###O#####",
+    "###MIGUEL",
+    "ODIS#A###",
+    "###DINESH",
+    "CUBA#E#E#",
+    "###Y#S#L#",
+    "#####H#S#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "DOOMSDAY",
+      "clue": "Subtitle of latest Marvel Avengers box office hit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers Doomsday Box Office: Marvel Film Nears Rs 500 Crore, Eyes Biggest Hollywood Record In India",
+        "url": "https://www.news18.com/movies/hollywood/avengers-doomsday-box-office-marvel-film-nears-rs-500-crore-eyes-biggest-hollywood-record-in-india-ws-l-10485469.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "MORTAZA",
+      "clue": "Picked up with father from Mirpur",
+      "topic": "sports",
+      "source": {
+        "title": "Former Bangladesh Captain Mashrafe Mortaza Arrested In Dhaka",
+        "url": "https://www.news18.com/cricket/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-ws-l-10486778.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MIGUEL",
+      "clue": "First name of Cuban President Diaz-Canel who rejected US claims",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Slanderous, False': Cuba President Rejects US Pretext For Strikes, Calls Attack 'Unjustified'",
+        "url": "https://www.news18.com/world/cuba-rejects-us-pretext-for-havana-strikes-calls-attack-unjustified-ws-l-10486479.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "GANESH",
+      "clue": "Deity revered at Griha Pravesh ceremony",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sara Ali Khan Buys Her First Home, Performs Ganesh Puja With Mom Amrita Singh; See Inside Photos",
+        "url": "https://www.news18.com/movies/bollywood/sara-ali-khan-buys-her-first-home-gives-a-peek-into-luxurious-residence-with-swimming-pool-vibrant-interiors-ws-l-10485807.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ODIS",
+      "clue": "Format in which Mortaza took 270 wickets for Bangladesh",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mashrafe Mortaza, Ex-Bangladesh Captain And Awami League MP, Arrested With Father In Dhaka",
+        "url": "https://www.news18.com/world/mashrafe-mortaza-ex-bangladesh-captain-and-awami-league-mp-arrested-with-father-in-dhaka-ws-l-10486817.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DINESH",
+      "clue": "Son of late lyricist Shailendra assisted by Salman Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan Steps In To Help Late Lyricist Shailendra’s Son Dinesh Amid Health And Financial Crisis: Report",
+        "url": "https://www.news18.com/movies/bollywood/salman-khan-steps-in-to-help-late-lyricist-shailendras-son-dinesh-amid-health-and-financial-crisis-report-ws-klt-10486767.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "SELS",
+      "clue": "Nottingham Forest goalkeeper beaten by Tielemans and Rashford",
+      "topic": "sports",
+      "source": {
+        "title": "Out Of Relegation Zone: Some Respite For Manchester United After 2-0 Win Over Nottingham Forest",
+        "url": "https://www.news18.com/sports/football/out-of-relegation-zone-some-respite-for-manchester-united-after-2-0-win-over-nottingham-forest-ws-klr-10485533.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CUBA",
+      "clue": "Nation whose deputy foreign minister vowed to win",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will Trump Launch More Strikes On Cuba? US President Says 'We're Not Looking For That'",
+        "url": "https://www.news18.com/world/will-trump-launch-more-strikes-on-cuba-us-president-says-were-not-looking-for-that-ws-l-10486124.html",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DINESH"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7D",
+          "guess": "SELS"
+        },
+        {
+          "word": "3A",
+          "guess": "MIGUEL"
+        },
+        {
+          "word": "5A",
+          "guess": "ODIS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "GANESH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DINESH"
+        },
+        {
+          "word": "8A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3A",
+          "guess": "MIGUEL"
+        },
+        {
+          "word": "7D",
+          "guess": "SELS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "GANESH"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "DINESH"
+        },
+        {
+          "word": "5A",
+          "guess": "ODIS"
+        },
+        {
+          "word": "1D",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3A",
+          "guess": "MIGUEL"
+        },
+        {
+          "word": "8A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7D",
+          "guess": "SEES"
+        },
+        {
+          "word": "2A",
+          "guess": "MORTAZA"
+        },
+        {
+          "word": "4D",
+          "guess": "GANESH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

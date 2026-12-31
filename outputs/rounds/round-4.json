@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-18",
+  "grid": [
+    "###FRANCE",
+    "#######B#",
+    "GOYAL##F#",
+    "U####BCCI",
+    "K#####A##",
+    "EPSTEIN##",
+    "S#####A##",
+    "H#####D##",
+    "#DEHSHAT#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "FRANCE",
+      "clue": "European team that beat India 2-1 to send them to bronze in World Squash Championships",
+      "topic": "sports",
+      "source": {
+        "title": "India Break New Ground With First-Ever Bronze At World Squash Team Championships",
+        "url": "https://www.news18.com/sports/other-sports/india-break-new-ground-with-first-ever-bronze-at-world-squash-team-championships-10473833.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CBFC",
+      "clue": "Censor board that granted King its certificate after a series of cuts and modifications",
+      "topic": "entertainment",
+      "source": {
+        "title": "'I Got Injured': Shah Rukh Khan Reveals Reason Behind King's Delay, Plans To 'Work More' In Coming Years",
+        "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-reveals-reason-behind-kings-delay-plans-to-work-more-in-coming-years-ws-lr-10473299.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "GOYAL",
+      "clue": "Announced three trade deals signed between December 12 and 16",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'It's A Hat-Trick': Piyush Goyal Says Trade Pacts With US, EU, Canada To Boost India's Exports",
+        "url": "https://www.news18.com/business/economy/its-a-hat-trick-piyush-goyal-says-trade-pacts-with-us-eu-canada-to-boost-indias-exports-10473081.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "GUKESH",
+      "clue": "Captioned his photo calm through the storm",
+      "topic": "sports",
+      "source": {
+        "title": "Hungarian GM Sends Special Message To D Gukesh After His Viral Post: 'Follow Your Heart'",
+        "url": "https://www.news18.com/sports/chess/hungarian-gm-sends-special-message-to-d-gukesh-after-his-viral-post-with-rumoured-girlfriend-10473861.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "BCCI",
+      "clue": "Board urged by IPL franchises to set Rs 5 crore maximum base price",
+      "topic": "sports",
+      "source": {
+        "title": "IPL Franchises Want BCCI To Increase Maximum Base Price Of Players To Rs 5 Crore From IPL 2028 Auction",
+        "url": "https://www.news18.com/cricket/ipl-franchises-want-bcci-to-increase-maximum-base-price-of-players-to-rs-5-crore-from-ipl-2028-auction-ws-l-10472643.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "CANADA",
+      "clue": "Country that committed $250 billion in investment to India under a new trade pact",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'India Secures $250 Billion Investment Commitment From Canada Under Trade Pact': Piyush Goyal",
+        "url": "https://www.news18.com/business/economy/india-secures-250-billion-investment-commitment-from-canada-under-trade-pact-10473115.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "EPSTEIN",
+      "clue": "Late convicted sex offender whose files bill Trump vetoed before Congress overridden it",
+      "topic": "current_affairs",
+      "source": {
+        "title": "'Nothing To Hide': Trump Reacts After US Congress Overrides His Veto On Epstein Files Bill",
+        "url": "https://www.news18.com/world/nothing-to-hide-trump-reacts-after-us-congress-overrides-his-veto-on-epstein-files-bill-ws-l-10472411.html",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DEHSHAT",
+      "clue": "SRK's self-description replacing fear",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan Reacts To King's Box Office Clash With Avengers: Doomsday: 'Main Darr Nahi Dehshat Hoon'",
+        "url": "https://www.news18.com/movies/bollywood/shah-rukh-khan-reacts-to-kings-box-office-clash-with-avengers-doomsday-main-darr-nahi-dehshat-hoon-ws-klt-10473368.html",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "4A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "3D",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": "CBFC"
+        },
+        {
+          "word": "3A",
+          "guess": "GIANT"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "2D",
+          "guess": "CBFC"
+        },
+        {
+          "word": "3A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4A",
+          "guess": "BCCI"
+        },
+        {
+          "word": "5D",
+          "guess": "CANADA"
+        },
+        {
+          "word": "3A",
+          "guess": "PACTS"
+        },
+        {
+          "word": "2D",
+          "guess": "CBFC"
+        },
+        {
+          "word": "7A",
+          "guess": "BADSHAH"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
