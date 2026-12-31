@@ -55,7 +55,7 @@ never enjoys a joke, and always answers the same way.
 
 ## Known weak spots
 
-Final 1 has two words from one arrest, and the clue for ODIS names another answer, MORTAZA. A few answers are dull
+Final 1 has two words from one arrest and two from the Cuba strikes, and the clue for ODIS names another answer, MORTAZA. A few answers are dull
 (DECEMBER, FEBRUARY) and a few clues flat (GANGULY). Grids have only 7 to 10 crossings. Learning
 changes which clues get picked, not how they are written.
 The clue checker sometimes returned incomplete replies, which this version treats as rejected clues, so some days had fewer
