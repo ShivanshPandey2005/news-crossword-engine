@@ -18,6 +18,11 @@
       "tricky": 0,
       "hard": 3
     },
+    "forecast": {
+      "words": 24,
+      "log_loss": 0.693,
+      "brier": 0.25
+    },
     "changes": [
       "sports_fan: predicted 4.0, solved 5 (on target)",
       "entertainment_fan: predicted 4.0, solved 6 (on target)",
@@ -46,6 +51,11 @@
       "easy": 5,
       "tricky": 0,
       "hard": 3
+    },
+    "forecast": {
+      "words": 24,
+      "log_loss": 0.581,
+      "brier": 0.196
     },
     "changes": [
       "sports_fan: predicted 5.4, solved 7 (too easy)",
@@ -76,6 +86,11 @@
       "tricky": 1,
       "hard": 2
     },
+    "forecast": {
+      "words": 24,
+      "log_loss": 0.566,
+      "brier": 0.177
+    },
     "changes": [
       "sports_fan: predicted 5.9, solved 5 (on target)",
       "entertainment_fan: predicted 5.9, solved 5 (on target)",
@@ -105,6 +120,11 @@
       "tricky": 1,
       "hard": 2
     },
+    "forecast": {
+      "words": 24,
+      "log_loss": 0.352,
+      "brier": 0.1
+    },
     "changes": [
       "sports_fan: predicted 5.5, solved 6 (on target)",
       "entertainment_fan: predicted 5.4, solved 5 (on target)",
@@ -133,6 +153,11 @@
       "easy": 5,
       "tricky": 1,
       "hard": 2
+    },
+    "forecast": {
+      "words": 24,
+      "log_loss": 0.338,
+      "brier": 0.104
     },
     "changes": [
       "sports_fan: predicted 5.8, solved 7 (too easy)",

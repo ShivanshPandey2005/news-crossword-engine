@@ -4,7 +4,7 @@ An "edition" is a fixed set of that day's articles. The creator writes from it a
 the personas read it, so a puzzle can never depend on a story nobody could have seen.
 Editions are cached in data/news/ (git-ignored: article text is not ours to republish).
 """
-import html, json, re, urllib.request
+import html, json, re, urllib.error, urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -13,6 +13,7 @@ CACHE = Path("data/news")
 SITEMAP = "https://www.news18.com/commonfeeds/v1/eng/sitemap/daily/{}.xml"
 AGENT = {"User-Agent": "crossword-engine/0.1"}
 PER_TOPIC = 14
+OFFLINE = "To check the submitted run with no network and no key: python run.py replay"
 TOPIC = {"cricket": "sports", "sports": "sports", "football": "sports",
          "movies": "entertainment", "entertainment": "entertainment", "music": "entertainment",
          "india": "current_affairs", "world": "current_affairs", "business": "current_affairs",
@@ -54,7 +55,11 @@ def edition(day, log=print):
     path = CACHE / f"{day}.json"
     if path.exists():
         return json.loads(path.read_text())
-    urls = re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)", _get(SITEMAP.format(day)))
+    try:
+        sitemap = _get(SITEMAP.format(day))
+    except urllib.error.URLError as err:                   # 403 from some networks, or no network at all
+        raise SystemExit(f"Could not get the news for {day} from News18 ({err}).\n{OFFLINE}") from None
+    urls = re.findall(r"<loc>\s*(?:<!\[CDATA\[)?\s*(https?://[^<\]\s]+)", sitemap)
     pools = {}
     for u in dict.fromkeys(urls):
         parts = u.split("/")
@@ -80,7 +85,7 @@ def edition(day, log=print):
         for url, a in good[:PER_TOPIC]:
             out.append({"id": len(out), "topic": topic, "title": a["title"], "body": a["body"], "url": url})
     if len(out) < 20:
-        raise RuntimeError(f"only {len(out)} usable articles for {day}")
+        raise RuntimeError(f"only {len(out)} usable articles for {day}; News18 may be refusing this network.\n{OFFLINE}")
     CACHE.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

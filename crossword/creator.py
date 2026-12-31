@@ -221,14 +221,20 @@ def verify(items, byid):
     return [it for it in items if it.clues]
 
 
-def create(edition, day, puzzle_id, state, seed=0, tries=2500):
-    """Returns (puzzle without plays, private notes used for learning)."""
+def create(edition, day, puzzle_id, state, seed=0, tries=2500, pool=None):
+    """Returns (puzzle without plays, private notes used for learning). pool: checked clues saved by an earlier run."""
     rng = random.Random(f"{day}-{seed}")
     planner = Planner(learner.fit(state["rows"]))
-    items = candidates(edition)
     byid = {a["id"]: a for a in edition}
-    written = sum(len(i.clues) for i in items)
-    items = verify(items, byid)
+    if pool:
+        items, written = [], pool["clues_written"]
+        for answer, article, topic, clues in pool["items"]:
+            items.append(Item(answer, article, topic))
+            items[-1].clues = clues
+    else:
+        items = candidates(edition)
+        written = sum(len(i.clues) for i in items)
+        items = verify(items, byid)
     best, tried = grid.search(items, planner.score, tries, rng)
     if best is None or best[0] < -90:
         raise RuntimeError(f"no valid grid from {len(items)} candidates")
@@ -248,6 +254,8 @@ def create(edition, day, puzzle_id, state, seed=0, tries=2500):
                       "p": {who: round(learner.predict(planner.model, who, x[who]), 2) for who in x}}
     puzzle = {"puzzle_id": puzzle_id, "news_date": day, "grid": rows, "words": words, "plays": []}
     return puzzle, {"words": notes, "clues_written": written, "grids_tried": tried,
+                    "pool": {"clues_written": written, "items": [[i.answer, i.article, i.topic, i.clues] for i in items],
+                             "articles": [{k: byid[n][k] for k in ("id", "title", "url")} for n in sorted({i.article for i in items})]},
                     "clues_verified": sum(len(i.clues) for i in items),
                     "expected": {who: round(sum(n["p"][who] for n in notes.values()), 1) for who in learner.PERSONAS}}
 

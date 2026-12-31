@@ -15,6 +15,13 @@
       "plays_on_target": 10,
       "mean_distance": 0.556,
       "mean_solved": 6.33
+    },
+    "distance_saved_by_learning": {
+      "mean": 0.056,
+      "bootstrap_95": [
+        -0.611,
+        0.611
+      ]
     }
   },
   "puzzles": [

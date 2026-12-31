@@ -1,7 +1,8 @@
 # A crossword engine that learns
 
 **In short.** The engine runs five rounds unattended, and its estimates of what each persona can solve change after every
-game. I could not show that this makes better puzzles than the same engine without learning, and I found out why.
+game. Those estimates do predict unseen games better than chance. I could not show that they lead to better puzzles than
+the same engine without learning, and I found out why.
 
 ## Did it improve?
 
@@ -13,11 +14,14 @@ game. I could not show that this makes better puzzles than the same engine witho
 
 In the finals, 5 of 9 plays land on 5-6 and every miss is too easy. Round scores mix learning with how hard a day's news
 is, so I also ran an untrained creator on the same unseen days, with the same clue pool and player. Over 6 matched
-puzzles, learned hit the target in **10 of 18** plays and untrained in **9 of 18** (average distance 0.56 and 0.61).
-**That is a tie.** I planned 12 pairs; the free API quota ended the run at 6. Three of the six days were also used while designing the
+puzzles, the learned creator's plays landed 0.56 words from the target on average and the untrained creator's 0.61. The
+gain of 0.06 has a 95% bootstrap interval of -0.61 to +0.61. **That is a tie.** I planned 12 pairs; the free API quota ended the run at 6. Three of the six days were also used while designing the
 engine; the other three are the final days, so the learned puzzles there are the finals themselves.
 
-**Why.** Replaying every recorded play showed that both creators made nearly the same puzzles. My planner hedges, so it
+**Did it learn anything?** Yes. Its forecasts for the three finals, made before play, score a log loss of 0.41. Always
+saying 50% scores 0.69, and always quoting the solve rate from the rounds scores 0.50.
+
+**Why no better puzzles?** Replaying every recorded play showed that both creators made nearly the same puzzles. My planner hedges, so it
 picks about five easy and two or three hard clues before it has learned anything. The learned creator also underrated
 difficult words: where it gave less than an even chance, it predicted 32% and 54% were solved, so the finals came out easy.
 
