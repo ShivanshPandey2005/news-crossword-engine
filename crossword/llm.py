@@ -16,6 +16,8 @@ BASE, KEY = os.getenv("LLM_BASE_URL"), os.getenv("LLM_API_KEY", "")
 OLLAMA = os.getenv("OLLAMA_HOST_URL", "http://127.0.0.1:11434")
 BATCH = 100 if BASE else 1              # articles per clue-writing request; small local models need one
 CACHE = Path("data/llm")
+SAVED = Path("replies.json")            # replies from the submitted run, so it can be repeated without a key
+_saved = json.loads(SAVED.read_text(encoding="utf-8")) if SAVED.exists() else {}
 
 
 def ask(prompt, schema, model, temperature=0.0, seed=0, max_tokens=700, need=None):
@@ -28,8 +30,6 @@ def ask(prompt, schema, model, temperature=0.0, seed=0, max_tokens=700, need=Non
 
 
 def _ask(prompt, schema, model, temperature, seed, max_tokens):
-    if BASE and not KEY:
-        raise SystemExit("LLM_API_KEY is empty: paste your key into .env")
     if BASE:                           # hosted APIs differ in schema support, so also say it in words
         prompt += "\n\nReply with only a JSON object matching this schema: " + json.dumps(schema)
     msgs = [{"role": "user", "content": prompt}]
@@ -47,6 +47,10 @@ def _ask(prompt, schema, model, temperature, seed, max_tokens):
     path = CACHE / (hashlib.sha256(url.encode() + data).hexdigest()[:32] + ".json")
     if path.exists():
         return json.loads(path.read_text())
+    if path.stem in _saved:
+        return json.loads(json.dumps(_saved[path.stem]))
+    if BASE and not KEY:
+        raise SystemExit("LLM_API_KEY is empty: paste your key into .env")
     head = {"Content-Type": "application/json", "User-Agent": "crossword-engine/0.1"}
     if BASE and KEY:
         head["Authorization"] = "Bearer " + KEY

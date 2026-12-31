@@ -1,5 +1,6 @@
 """Offline tests, no network or model: python -m unittest"""
-import inspect, random, unittest
+import inspect, json, random, unittest
+from pathlib import Path
 from unittest import mock
 import check_puzzle
 from crossword import creator, grid, learner, llm, player
@@ -124,6 +125,23 @@ class Engine(unittest.TestCase):
         a = {"title": "Stokes named captain", "body": "Ben Stokes will lead the team."}
         self.assertFalse(creator.clue_ok("Stokes will lead the team next", "stokes", a))
         self.assertTrue(creator.clue_ok("Ben who will lead the team", "stokes", a))
+
+    def test_submitted_log_follows_from_the_recorded_plays(self):
+        """Repeat all five learning steps from outputs/: same predictions, same changes, same final state."""
+        load = lambda f: json.loads(Path("outputs", f).read_text(encoding="utf-8"))
+        final, state = load("creator_state.json"), creator.new_state()
+        for entry in load("improvement_log.json"):
+            puzzle, model = load(f"rounds/round-{entry['round']}.json"), learner.fit(state["rows"])
+            rows, notes = iter(final["rows"][len(state["rows"]):]), {}
+            for play in puzzle["plays"]:
+                for wid in dict.fromkeys(a["word"] for a in play["attempts"]):
+                    notes.setdefault(wid, {"x": {}})["x"][play["persona"]] = next(rows)[1]
+            expected = {who: round(sum(round(learner.predict(model, who, n["x"][who]), 2) for n in notes.values()), 1)
+                        for who in PERSONAS}
+            self.assertEqual(expected, entry["creator_expected"])
+            state, changes = creator.learn(state, puzzle, {"words": notes, "expected": expected})
+            self.assertEqual(changes, entry["changes"])
+        self.assertEqual(state, final)
 
 
 if __name__ == "__main__":

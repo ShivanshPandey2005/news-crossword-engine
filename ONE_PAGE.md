@@ -14,7 +14,8 @@ game. I could not show that this makes better puzzles than the same engine witho
 In the finals, 5 of 9 plays land on 5-6 and every miss is too easy. Round scores mix learning with how hard a day's news
 is, so I also ran an untrained creator on the same unseen days, with the same clue pool and player. Over 6 matched
 puzzles, learned hit the target in **10 of 18** plays and untrained in **9 of 18** (average distance 0.56 and 0.61).
-**That is a tie.** I planned 12 pairs; the free API quota ended the run at 6. Three of the six days were also used while designing the engine.
+**That is a tie.** I planned 12 pairs; the free API quota ended the run at 6. Three of the six days were also used while designing the
+engine; the other three are the final days, so the learned puzzles there are the finals themselves.
 
 **Why.** Replaying every recorded play showed that both creators made nearly the same puzzles. My planner hedges, so it
 picks about five easy and two or three hard clues before it has learned anything. The learned creator also underrated
@@ -50,6 +51,8 @@ never enjoys a joke, and always answers the same way.
 
 ## Known weak spots
 
-Final 1 has two words from one arrest, and the clue for ODIS names another answer, MORTAZA. A few clues are flat (GANGULY).
+Final 1 has two words from one arrest, and the clue for ODIS names another answer, MORTAZA. A few answers are dull
+(DECEMBER, FEBRUARY) and a few clues flat (GANGULY). Grids have only 7 to 10 crossings. Learning
+changes which clues get picked, not how they are written.
 The clue checker sometimes returned incomplete replies, which this version treats as rejected clues, so some days had fewer
 words to choose from. Next: fix those, and test on more days, since five rounds is little data to learn from.

@@ -27,8 +27,19 @@ A puzzle takes 2-3 minutes on Gemini's free tier, mostly waiting on rate limits.
 interrupted run picks up where it stopped. If a daily quota runs out, the run stops and names the quota; run the same
 command again after it resets. One full `loop` + `final` + `evaluate` needs more than one day of free quota.
 
-To reproduce the submitted run: `loop --days 2026-12-15 2026-12-16 2026-12-17 2026-12-18 2026-12-19`, then
-`final --days 2026-12-28 2026-12-29 2026-12-30`. Without the cached replies, a model may word clues differently.
+## Repeat the submitted run without a key
+
+```bash
+cp .env.example .env        # leave the key empty
+python run.py loop --days 2026-12-15 2026-12-16 2026-12-17 2026-12-18 2026-12-19
+python run.py final --days 2026-12-28 2026-12-29 2026-12-30
+git status --short outputs  # prints nothing: every file came out the same
+```
+
+This takes about three minutes. It downloads the same articles from News18 and takes the models' answers from
+`replies.json`, which holds all 238 replies from that run. Everything else runs for real: grid search, referee, learning.
+If News18 edits one of those articles, the request no longer matches and the run asks for a key. Any other days call the
+models live. `python -m unittest` also repeats the five learning steps from the recorded plays, with no network at all.
 
 ## How it works
 
@@ -52,4 +63,4 @@ has only headlines. It keeps nothing between puzzles.
 what a persona read or recalled.
 
 News comes from News18's public dated sitemap. Article text stays in the git-ignored `data/` folder; the repo has only
-headlines and links.
+headlines, links, and the models' clues and guesses.
